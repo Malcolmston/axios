@@ -1,3 +1,3 @@
-module github.com/malcolmston/axios
+module goported.com/axios
 
 go 1.24

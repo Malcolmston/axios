@@ -10,7 +10,7 @@ export const NODE_ACCENT = '#8cc84b';
 
 export const AXIOS: Lib = {
   id:"axios", name:"axios", icon:'<i class="fa-solid fa-arrow-right-arrow-left"></i>', accent:"#a78bfa",
-  pkg:"github.com/malcolmston/axios", node:"axios/axios",
+  pkg:"goported.com/axios", node:"axios/axios",
   repo:"https://github.com/malcolmston/axios", docs:"https://malcolmston.github.io/axios/",
   tagline:"An ergonomic, axios-style HTTP client for Go.",
   blurb:"A from-scratch, standard-library-only Go HTTP client that brings the ergonomics of JavaScript's axios "+
@@ -49,7 +49,7 @@ console.log(data.name);
 
 await api.post("/users", { name: "Ada", age: 36 });`,
   go_code:
-`import "github.com/malcolmston/axios"
+`import "goported.com/axios"
 
 client := axios.New(axios.Config{
 	BaseURL:     "https://api.example.com",

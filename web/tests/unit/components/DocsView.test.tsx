@@ -5,10 +5,10 @@ import type { DocIndex } from 'go-ui';
 
 // A minimal DocIndex the stubbed fetch returns for DocsApp's doc.json request.
 const DOC_INDEX: DocIndex = {
-  module: 'github.com/malcolmston/axios',
+  module: 'goported.com/axios',
   packages: [
     {
-      importPath: 'github.com/malcolmston/axios',
+      importPath: 'goported.com/axios',
       name: 'axios',
       synopsis: 'Package axios is an ergonomic, axios-style HTTP client built on net/http.',
       doc: 'Package axios is an ergonomic, axios-style HTTP client built on net/http.',

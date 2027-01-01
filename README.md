@@ -36,7 +36,7 @@ Features:
 ## Install
 
 ```sh
-go get github.com/malcolmston/axios
+go get goported.com/axios
 ```
 
 Requires Go 1.24+.
@@ -51,7 +51,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/malcolmston/axios"
+	"goported.com/axios"
 )
 
 type User struct {

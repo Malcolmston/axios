@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"net/url"
 
-	"github.com/malcolmston/axios"
+	"goported.com/axios"
 )
 
 // Example demonstrates a basic GET request against a test server, decoding the
